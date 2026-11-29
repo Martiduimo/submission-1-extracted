@@ -1,5 +1,7 @@
 # Comparing Hand-Crafted and Induced Rule-Based Systems for Income Prediction on the Adult Census Dataset
 
+**Code repository:** https://github.com/Martiduimo/submission-1-extracted
+
 ## 1. Introduction
 
 Predicting individual income from census attributes is a long-standing benchmark in machine learning, yet it sits uneasily with the growing demand for transparent, auditable decision systems (Rudin, 2019). In domains such as credit assessment and welfare administration — where the European Commission's Artificial Intelligence Act treats score-influencing systems as high-risk — a model that can be interrogated line by line is often preferable to a marginally more accurate black box (European Commission, 2021). Rule-based (RB) systems offer exactly this property: every prediction is the trace of an explicit, human-readable proposition.
