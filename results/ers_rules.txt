@@ -1,0 +1,14 @@
+IF capital-gain >= 5000 THEN >50K
+IF education in {Doctorate, Prof-school, Masters, Bachelors} AND age >= 30 THEN >50K
+IF age >= 35 AND age <= 60 AND hours-per-week >= 40 AND occupation in {Protective-serv, Prof-specialty, Armed-Forces, Tech-support, Exec-managerial} THEN >50K
+IF marital-status == Married-civ-spouse AND age >= 30 AND age <= 60 AND hours-per-week >= 40 AND education in {Doctorate, Prof-school, Masters, Bachelors} THEN >50K
+IF age > 60 AND occupation in {Protective-serv, Prof-specialty, Armed-Forces, Tech-support, Exec-managerial} AND hours-per-week >= 20 THEN >50K
+IF age >= 25 AND age < 35 AND education in {Doctorate, Prof-school, Masters} AND hours-per-week >= 35 THEN >50K
+IF age <= 22 AND hours-per-week <= 25 THEN <=50K
+IF age <= 30 AND education in {1st-4th, 5th-6th, Preschool, Assoc-voc, 7th-8th, 12th, Assoc-acdm, Some-college, HS-grad, 11th, 10th, 9th} THEN <=50K
+IF education in {1st-4th, 5th-6th, Preschool, Assoc-voc, 7th-8th, 12th, Assoc-acdm, Some-college, HS-grad, 11th, 10th, 9th} AND hours-per-week <= 35 AND marital-status in {Widowed, Divorced, Separated, Never-married} THEN <=50K
+IF occupation in {Handlers-cleaners, Priv-house-serv, Transport-moving, Farming-fishing, Armed-Forces, Machine-op-inspct} AND hours-per-week <= 35 THEN <=50K
+IF marital-status == Never-married AND age <= 30 AND occupation not in {Protective-serv, Prof-specialty, Armed-Forces, Tech-support, Exec-managerial} THEN <=50K
+IF age >= 62 AND hours-per-week <= 30 AND capital-gain == 0 THEN <=50K
+IF workclass == Self-emp-not-inc AND hours-per-week <= 35 AND education not in {Doctorate, Prof-school, Masters, Bachelors} THEN <=50K
+DEFAULT -> <=50K

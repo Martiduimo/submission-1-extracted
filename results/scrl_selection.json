@@ -1,0 +1,23 @@
+{
+  "selected_config": {
+    "beam_width": 5,
+    "min_coverage": 25,
+    "max_rules": 120,
+    "max_conditions": 4
+  },
+  "val_macro_f1": 0.7652,
+  "final_test": {
+    "accuracy": 0.8267,
+    "precision_>50K": 0.7245,
+    "recall_>50K": 0.4754,
+    "f1_>50K": 0.5741,
+    "f1_<=50K": 0.8912,
+    "macro_f1": 0.7326,
+    "confusion": {
+      "TN": 10691,
+      "FP": 669,
+      "FN": 1941,
+      "TP": 1759
+    }
+  }
+}
